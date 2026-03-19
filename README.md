@@ -1,3 +1,6 @@
+# I clone this project from the project Lambda Converters [![NuGet](https://img.shields.io/nuget/v/LambdaConverters.svg)](https://www.nuget.org/packages/LambdaConverters). Because i use avalonia and like this project, so I want to migrate this project to support avalonia. 
+# !!!This project is still in develop, NO release any runnable version.!!!
+
 # Lambda Converters [![NuGet](https://img.shields.io/nuget/v/LambdaConverters.svg)](https://www.nuget.org/packages/LambdaConverters) [![ReSharper Extension](https://img.shields.io/resharper/v/LambdaConverters.Annotations.svg?label=ReSharper%20Extension)](https://plugins.jetbrains.com/plugin/11659-lambda-converters-annotations)
 
 The library allows to create `IValueConverter`, `IMultiValueConverter`, `DataTemplateSelector`, and `ValidationRule` objects with the most convenient syntax available, ideally, using the lambda expressions.
